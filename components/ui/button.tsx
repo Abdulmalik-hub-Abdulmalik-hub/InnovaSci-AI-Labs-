@@ -10,14 +10,14 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant = "default", size = "default", ...props }, ref) => {
-    const baseStyles = "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:pointer-events-none disabled:opacity-50";
+    const baseStyles = "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-2xl text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary disabled:pointer-events-none disabled:opacity-50";
     
     const variants = {
-      default: "bg-primary text-primary-foreground shadow-md hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25",
-      outline: "border border-border bg-transparent hover:bg-secondary hover:text-foreground",
-      ghost: "hover:bg-secondary hover:text-foreground",
-      destructive: "bg-error text-white hover:bg-error/90",
-      link: "text-primary underline-offset-4 hover:underline",
+      default: "bg-gradient-to-r from-primary via-blue-600 to-accent text-primary-foreground shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 active:shadow-md",
+      outline: "border-2 border-primary bg-transparent text-primary hover:bg-primary/5 active:bg-primary/10",
+      ghost: "text-foreground hover:bg-secondary/50 active:bg-secondary",
+      destructive: "bg-red-600 text-white hover:bg-red-700 active:bg-red-800",
+      link: "text-primary underline-offset-4 hover:underline active:text-primary/80",
     };
     
     const sizes = {

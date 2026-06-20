@@ -8,12 +8,12 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLDivElement> {
 const Badge = React.forwardRef<HTMLDivElement, BadgeProps>(
   ({ className, variant = "default", ...props }, ref) => {
     const variants = {
-      default: "bg-primary/10 text-primary border-primary/20",
-      secondary: "bg-secondary text-secondary-foreground border-secondary",
-      outline: "border border-border text-foreground",
-      success: "bg-success/10 text-success border-success/20",
-      warning: "bg-warning/10 text-warning border-warning/20",
-      error: "bg-error/10 text-error border-error/20",
+      default: "bg-primary/10 text-primary border border-primary/30",
+      secondary: "bg-blue-100 text-blue-800 border border-blue-200",
+      outline: "border-2 border-border text-foreground",
+      success: "bg-green-100 text-green-800 border border-green-200",
+      warning: "bg-yellow-100 text-yellow-800 border border-yellow-200",
+      error: "bg-red-100 text-red-800 border border-red-200",
     };
 
     return (

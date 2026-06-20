@@ -1,0 +1,20 @@
+# Branding Assets Directory
+# This directory contains InnovaSci AI Labs branding assets
+
+# logo-full/ - Full logos with text
+#   - logo.svg - Light backgrounds
+#   - logo-dark.svg - Dark backgrounds  
+#   - logo.png - PNG fallback
+
+# icon-only/ - Icon-only logos without text
+#   - icon-1024.png - Master icon
+#   - icon-512.png - App icon / social profile
+#   - icon-192.png - PWA / mobile home screen icon
+#   - icon.svg - Vector icon-only version
+
+# favicon/ - Browser tab icons
+#   - favicon.ico - Browser tab icon (32x32 / 64x64)
+#   - favicon.png - PNG fallback
+
+# social/ - Social sharing assets
+#   - og-image.png - Open Graph preview (1200x630)

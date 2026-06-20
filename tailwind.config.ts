@@ -42,9 +42,9 @@ export default {
         },
         // Gradient colors
         gradient: {
-          start: "#8B5CF6", // Purple
-          mid: "#3B82F6", // Blue
-          end: "#14B8A6", // Teal
+          start: "#6D28D9", // InnovaSci Purple
+          mid: "#2563EB", // InnovaSci Blue
+          end: "#0D9488", // InnovaSci Teal
         },
         // Status colors
         success: "#10B981",
@@ -59,8 +59,8 @@ export default {
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic": "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
-        "gradient-primary": "linear-gradient(135deg, #8B5CF6 0%, #3B82F6 50%, #14B8A6 100%)",
-        "gradient-dark": "linear-gradient(180deg, #0f0f23 0%, #1a1a2e 100%)",
+        "gradient-primary": "linear-gradient(135deg, #6D28D9 0%, #2563EB 50%, #0D9488 100%)",
+        "gradient-light": "linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%)",
       },
       animation: {
         "fade-in": "fadeIn 0.5s ease-in-out",
@@ -98,8 +98,8 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       boxShadow: {
-        glow: "0 0 20px rgba(139, 92, 246, 0.3)",
-        "glow-lg": "0 0 40px rgba(139, 92, 246, 0.4)",
+        glow: "0 0 20px rgba(109, 40, 217, 0.2)",
+        "glow-lg": "0 0 40px rgba(109, 40, 217, 0.25)",
       },
     },
   },
