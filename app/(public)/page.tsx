@@ -1,8 +1,16 @@
 import Link from "next/link";
-import { ArrowRight, FlaskConical, Globe, GraduationCap, Award, Monitor, Brain, Zap, Users, BookOpen, Rocket } from "lucide-react";
+import { ArrowRight, FlaskConical, Globe, GraduationCap, Award, Monitor, Brain, Zap, Users, BookOpen, Rocket, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { HeroSection } from "@/components/sections/hero-section";
+import { StatsSection } from "@/components/sections/stats-section";
+import { FeaturesSection } from "@/components/sections/features-section";
+import { ProductsSection } from "@/components/sections/products-section";
+import { CTASection } from "@/components/sections/cta-section";
+import { TestimonialsSection } from "@/components/sections/testimonials-section";
+import { ResearchSection } from "@/components/sections/research-section";
+import { TimelineSection } from "@/components/sections/timeline-section";
 
 // Product data for preview
 const products = [
@@ -83,71 +91,29 @@ const features = [
 export default function HomePage() {
   return (
     <div className="relative">
-      {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center overflow-hidden">
-        {/* Background Effects */}
-        <div className="absolute inset-0 bg-gradient-dark" />
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl animate-float" />
-          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-accent/20 rounded-full blur-3xl animate-float delay-200" />
-          <div className="absolute top-1/2 right-1/3 w-64 h-64 bg-gradient-end/20 rounded-full blur-3xl animate-float delay-400" />
-        </div>
+      {/* Premium Hero Section */}
+      <HeroSection />
 
-        <div className="container-wide relative z-10 py-20">
-          <div className="max-w-4xl">
-            <Badge variant="outline" className="mb-6 text-sm px-4 py-1">
-              <Zap className="w-3 h-3 mr-2 text-primary" />
-              Pioneering the Future of Scientific Research
-            </Badge>
-            
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-              <span className="gradient-text">Intelligence</span>
-              <br />
-              at the Speed of Science
-            </h1>
-            
-            <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-2xl leading-relaxed">
-              Empowering the next era of discovery by integrating precision-engineered AI with empirical scientific research.
-            </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/products">
-                <Button size="lg" className="group">
-                  Explore Products
-                  <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-                </Button>
-              </Link>
-              <Link href="/about">
-                <Button size="lg" variant="outline">
-                  Learn More
-                </Button>
-              </Link>
-            </div>
-          </div>
-        </div>
+      {/* Animated Stats Section */}
+      <StatsSection />
 
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-          <div className="w-6 h-10 rounded-full border-2 border-border flex justify-center pt-2">
-            <div className="w-1.5 h-3 bg-primary rounded-full animate-pulse" />
-          </div>
-        </div>
-      </section>
+      {/* Features Section */}
+      <FeaturesSection />
 
-      {/* Stats Section */}
-      <section className="py-20 bg-background-secondary border-y border-border">
-        <div className="container-wide">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map((stat) => (
-              <div key={stat.label} className="text-center">
-                <stat.icon className="w-8 h-8 mx-auto mb-4 text-primary" />
-                <div className="text-4xl md:text-5xl font-bold gradient-text mb-2">{stat.value}</div>
-                <div className="text-sm text-muted-foreground">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Products Showcase Section */}
+      <ProductsSection />
+
+      {/* Testimonials Section */}
+      <TestimonialsSection />
+
+      {/* Research & Publications Section */}
+      <ResearchSection />
+
+      {/* Innovation Timeline Section */}
+      <TimelineSection />
+
+      {/* Call-to-Action Section */}
+      <CTASection />
 
       {/* Features Section */}
       <section className="py-24">
