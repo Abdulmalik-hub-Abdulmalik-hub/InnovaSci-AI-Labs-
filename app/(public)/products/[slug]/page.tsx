@@ -295,7 +295,7 @@ export default async function ProductPage({ params }: PageProps) {
     <div>
       {/* Hero Section */}
       <section className="py-24 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-dark" />
+        <div className="absolute inset-0 surface-gradient" />
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl" />
         </div>
@@ -398,7 +398,7 @@ export default async function ProductPage({ params }: PageProps) {
 
       {/* CTA Section */}
       <section className="py-24 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-dark" />
+        <div className="absolute inset-0 surface-gradient" />
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl" />
         </div>
